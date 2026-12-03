@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local SQLite database (rebuilt deterministically by data_cleaning.py)
+data/processed/smart_farming.db
+
+# Environment & secrets
+.env
+*.pem
+*.key
